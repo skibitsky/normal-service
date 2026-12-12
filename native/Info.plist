@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleName</key><string>Normal Service</string>
+  <key>CFBundleDisplayName</key><string>Normal Service</string>
+  <key>CFBundleIdentifier</key><string>it.sanvero.normal-service</string>
+  <key>CFBundleExecutable</key><string>NormalService</string>
+  <key>CFBundleIconFile</key><string>Radio</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>GCSupportsControllerUserInteraction</key><true/>
+  <key>GCSupportedGameControllers</key><array><dict><key>ProfileName</key><string>ExtendedGamepad</string></dict></array>
+  <key>CFBundleVersion</key><string>2</string>
+  <key>CFBundleShortVersionString</key><string>1.1</string>
+  <key>CFBundleDevelopmentRegion</key><string>en</string>
+  <key>LSApplicationCategoryType</key><string>public.app-category.adventure-games</string>
+  <key>LSMinimumSystemVersion</key><string>13.3</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>NSPrincipalClass</key><string>NSApplication</string>
+  <key>NSHumanReadableCopyright</key><string>Normal Service · An original work of fiction</string>
+</dict>
+</plist>

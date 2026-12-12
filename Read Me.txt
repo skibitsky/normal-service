@@ -1,0 +1,58 @@
+NORMAL SERVICE
+A radio play in six acts
+
+
+24 April 1945. A radio worker in occupied northern Italy has until dawn to
+make the town sound happy. You play Ada Serra, the woman at the sound desk.
+
+Allow about half an hour. Headphones are worthwhile. Dialogue appears as
+text, with a score, ambient sound and record effects.
+
+
+PLAY
+
+Open docs/index.html in a desktop browser with WebGL 2. An offline export
+is also called Normal Service.html. If you have built a local Mac version,
+double-click Normal Service.app. Each edition keeps its own saves.
+
+Start with Begin. A ringing telephone is your first task.
+
+
+GAMEPAD
+
+Connect a standard dual-stick controller, then press a button. The Mac app
+and browser version both support controllers. If the browser asks for a
+click to enable sound, click once. The Mac app is best for gamepad-only play.
+
+Left stick walks. Right stick looks. Hold RT / R2 to hurry.
+A / Cross confirms, talks or selects. B / Circle goes back or undoes a beat.
+X / Square listens. Y / Triangle guides you to the next task or gives a hint.
+LB / L1 opens the notebook. Menu / Options pauses.
+Use the D-pad and follow the prompts to operate each device. RB / R1 checks
+a puzzle. The left trigger can ask Ada to finish it after the last hint.
+
+
+MOUSE AND KEYBOARD
+
+Click an orange diamond to approach and interact. White diamonds mark
+optional details. Click the ground to walk there.
+
+You can also use WASD to walk, Shift to hurry, and drag or use the arrow
+keys to look. Press E to interact. Click or press Space to advance dialogue.
+Choose a reply with the mouse, its number, or the arrow keys and Enter.
+
+H     Go to the next task. At a puzzle, ask for a hint. After the last
+      hint you can let Ada solve it.
+L     Listen. Turn to centre a sound, then hold still. E turns you toward
+      a sound. Press L to return to walking.
+J     Open the notebook. Review notes, dialogue and sounds.
+Esc   Pause, change settings or return to the title screen.
+
+Progress saves at the end of each interaction. Pausing keeps the current
+puzzle in place. Quitting mid-puzzle takes you back to its start.
+After the credits you can replay the broadcast or revisit any act.
+
+
+San Vero, its residents, their recordings and the events in the town are
+fictional. The story deals with occupation, forced labour, bereavement
+and complicity. There is no graphic violence.

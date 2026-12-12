@@ -1,0 +1,101 @@
+#film {
+  visibility: hidden;
+}
+#image,
+#tool {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+#tool {
+  overflow: hidden;
+}
+* {
+  animation: none !important;
+  transition: none !important;
+}
+.device {
+  background: #0d191a66;
+}
+.tool {
+  height: 585px;
+  width: 1036px;
+  padding: 53px 53px 46px;
+  display: block;
+}
+.tool-head h2 {
+  font-size: 72px;
+  margin: 12px auto 34px;
+}
+.tool-head p,
+.tool-foot,
+.listen-ref,
+.foley .buttonline,
+.foley .pads kbd {
+  display: none;
+}
+.tool-head .machine-id {
+  font-size: 17px;
+}
+.apparatus {
+  height: 295px;
+  justify-content: space-between;
+}
+.foley .cue-strip {
+  font-size: 22px;
+}
+.pad {
+  font-size: 38px;
+  letter-spacing: 0.019em;
+}
+.beats span {
+  font-size: 28px;
+}
+.foley .pad.hit {
+  box-shadow: 0 6px 40px #ffae3850;
+  background: #f37f4f;
+}
+.portrait .tool {
+  width: 837px;
+  height: 1006px;
+  padding: 68px 48px;
+}
+.portrait .apparatus {
+  height: 604px;
+}
+.portrait .machine-id {
+  font-size: 27px;
+}
+.portrait .tool-head h2 {
+  font-size: 96px;
+  margin: 24px auto 56px;
+}
+.portrait .cue-strip {
+  font-size: 36px;
+  padding: 26px 35px;
+  display: block;
+  text-align: center;
+}
+.portrait .cue-strip b {
+  display: none;
+}
+.portrait .pads,
+.portrait .beats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+.portrait .beats {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+.portrait .beats span {
+  font-size: 38px;
+  min-height: 77px;
+}
+.portrait .pad {
+  font-size: 46px;
+  padding: 32px 12px;
+}

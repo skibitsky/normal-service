@@ -1,0 +1,33 @@
+{
+  "name": "normal-service",
+  "version": "1.1.0",
+  "private": true,
+  "description": "A first-person radio play in the last spring of the war.",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/build.mjs --dev",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "build": "node scripts/build.mjs",
+    "mac": "bash scripts/mac.sh",
+    "test": "npm run check && node test/state.mjs && npm run build && node test/play.mjs --negative --settings --reload --replay",
+    "test:explore": "node test/explore.mjs && node test/branches.mjs",
+    "test:audio": "node test/sound.mjs",
+    "format": "prettier --write \"src/**/*.ts\" \"src/*.css\" \"scripts/*.mjs\" \"test/*.mjs\" \"trailer/*.{ts,css,js,mjs}\"",
+    "package:mac": "bash scripts/package.sh",
+    "test:pad": "npm run build && node test/gamepad.mjs --release",
+    "trailer": "npm run build && node trailer/render.mjs && node trailer/sound.mjs && bash trailer/export.sh && node trailer/verify.mjs"
+  },
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/source-serif-4": "^5.3.2",
+    "three": "0.186.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.186.0",
+    "esbuild": "0.28.1",
+    "playwright": "1.64.1",
+    "prettier": "^3.9.9",
+    "typescript": "5.9.3"
+  }
+}

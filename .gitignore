@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+build/
+*.app/
+*.zip
+.idea/
+
+# Local exports. Only the ready-to-play site and widescreen trailer live in docs.
+/Normal Service.html
+/Trailers/
